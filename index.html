@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Full-Stack Next.js & AI Developer — Portfolio</title>
+  <meta name="description" content="Full-stack developer building production-ready SaaS and AI-integrated web apps with Next.js, TypeScript, Prisma and PostgreSQL." />
+  <style>
+    :root{
+      --bg:#0b0d12; --panel:#12151c; --panel-2:#161a23;
+      --text:#e7ebf2; --muted:#97a0b0; --line:#222836;
+      --accent:#5b8cff; --accent-2:#7c5bff; --ok:#3ad29f;
+      --radius:16px; --max:1040px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; background:var(--bg); color:var(--text);
+      font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif;
+      -webkit-font-smoothing:antialiased;
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+    .muted{color:var(--muted)}
+    .accent{color:var(--accent)}
+
+    /* nav */
+    nav{position:sticky;top:0;z-index:10;background:rgba(11,13,18,.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+    nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+    nav .brand{font-weight:700;letter-spacing:.2px}
+    nav .links{display:flex;gap:22px}
+    nav .links a{color:var(--muted);font-size:14px}
+    nav .links a:hover{color:var(--text)}
+    @media(max-width:620px){nav .links{display:none}}
+
+    /* hero */
+    header{padding:72px 0 40px;background:
+      radial-gradient(900px 400px at 80% -10%, rgba(124,91,255,.18), transparent),
+      radial-gradient(700px 360px at 0% 0%, rgba(91,140,255,.16), transparent)}
+    .pill{display:inline-block;font-size:13px;color:var(--ok);border:1px solid var(--line);background:var(--panel);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+    h1{font-size:clamp(30px,5vw,50px);line-height:1.1;margin:0 0 16px;letter-spacing:-.5px}
+    h1 span{background:linear-gradient(90deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:clamp(16px,2.3vw,20px);color:var(--muted);max-width:680px;margin:0 0 26px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:12px 20px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid var(--line)}
+    .btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));border:none;color:#fff}
+    .btn.ghost{background:var(--panel);color:var(--text)}
+    .btn:hover{transform:translateY(-1px);transition:.15s}
+
+    section{padding:48px 0;border-top:1px solid var(--line)}
+    h2{font-size:26px;margin:0 0 8px;letter-spacing:-.3px}
+    .sub{color:var(--muted);margin:0 0 26px}
+
+    /* skills */
+    .tags{display:flex;flex-wrap:wrap;gap:10px}
+    .tag{background:var(--panel);border:1px solid var(--line);color:var(--text);padding:8px 14px;border-radius:10px;font-size:14px}
+
+    /* cases */
+    .case{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px;margin-bottom:22px}
+    .case h3{margin:0 0 4px;font-size:21px}
+    .case .role{color:var(--accent);font-size:14px;font-weight:600;margin-bottom:16px}
+    .case .block{margin:14px 0}
+    .case .block b{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.8px;margin-bottom:4px}
+    .stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+    .stack span{background:var(--panel-2);border:1px solid var(--line);padding:5px 11px;border-radius:8px;font-size:13px;color:var(--muted)}
+    .links-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px}
+    .links-row a{font-size:14px;font-weight:600;color:var(--accent)}
+    .note{font-size:13px;color:var(--muted);background:var(--panel-2);border-left:3px solid var(--accent);padding:8px 12px;border-radius:6px;margin-top:14px}
+
+    /* contact */
+    .contact{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:30px;text-align:center}
+    .contact h2{margin-bottom:6px}
+    footer{padding:30px 0;color:var(--muted);font-size:13px;text-align:center;border-top:1px solid var(--line)}
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap">
+      <div class="brand">asansbtv<span class="accent">.dev</span></div>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <div class="wrap">
+      <span class="pill">● Available for freelance projects</span>
+      <h1>I build <span>production-ready SaaS</span><br/>and AI-integrated web apps</h1>
+      <p class="lead">
+        Full-stack developer working with Next.js, TypeScript, Prisma and PostgreSQL.
+        I don't stop at prototypes — I ship real products with a database, authentication,
+        payments and deployment. Including AI features powered by Claude and GPT.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#contact">Hire me</a>
+        <a class="btn ghost" href="#work">See my work</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <p class="sub">What I do and how I work</p>
+      <p style="max-width:760px">
+        I design and build complete web applications — frontend, backend, database and
+        deployment. My focus is delivering a <b>finished, working result</b>: not a folder of
+        code you have to figure out yourself, but a product you can actually use.
+      </p>
+      <ul style="max-width:760px;color:var(--muted);padding-left:18px">
+        <li>Build an <b>MVP</b> for your startup idea — a full app with admin panel, in 1–2 weeks.</li>
+        <li>Add <b>AI features</b> to your product — chatbots, AI agents, Claude/GPT integrations, automation.</li>
+        <li>Develop a <b>SaaS</b> from scratch: auth, roles, billing, dashboards.</li>
+        <li>Deploy and maintain it on <b>Vercel or a VPS</b> (Docker), with your own domain.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills &amp; Stack</h2>
+      <p class="sub">Tools I use in production</p>
+      <div class="tags">
+        <span class="tag">Next.js</span><span class="tag">React</span><span class="tag">TypeScript</span>
+        <span class="tag">Node.js</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span>
+        <span class="tag">Tailwind CSS</span><span class="tag">REST API</span><span class="tag">Auth.js</span>
+        <span class="tag">Docker</span><span class="tag">Vercel</span><span class="tag">VPS / Hostinger</span>
+        <span class="tag">Claude API</span><span class="tag">OpenAI API</span><span class="tag">AI Agents</span>
+        <span class="tag">Vitest</span><span class="tag">Playwright</span><span class="tag">SaaS</span>
+        <span class="tag">MVP Development</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected Work</h2>
+      <p class="sub">Real projects I designed and built</p>
+
+      <!-- CASE 1 -->
+      <div class="case">
+        <h3>FlipOS — SaaS for Real Estate Flipping</h3>
+        <div class="role">Full-Stack Developer · Ongoing Development</div>
+        <div class="block">
+          <b>Problem</b>
+          Real estate flippers tracked deals in spreadsheets and chats — no single place to
+          manage a property from sourcing to resale.
+        </div>
+        <div class="block">
+          <b>What I do on it</b>
+          I'm the developer actively building FlipOS — shipping features across the full stack and
+          working inside a serious engineering setup: three environments (local Docker → staging VPS
+          → production), 80%+ automated test coverage, and documented architecture decisions (ADRs).
+          The product digitizes the full deal lifecycle — role-based access (investors, managers),
+          deal tracking, payments and CRM integration.
+        </div>
+        <div class="block">
+          <b>Stack</b>
+          <div class="stack">
+            <span>Next.js 16</span><span>TypeScript</span><span>Prisma</span>
+            <span>PostgreSQL + RLS</span><span>Auth.js v5</span><span>Docker</span>
+            <span>Vitest</span><span>Playwright</span><span>Hostinger VPS</span>
+          </div>
+        </div>
+        <div class="note">Currently in active development (Phase 4). Engineering walkthrough &amp; screenshots available on request.</div>
+        <div class="links-row">
+          <a href="#contact">Request a walkthrough →</a>
+        </div>
+      </div>
+
+      <!-- CASE 2 -->
+      <div class="case">
+        <h3>WorkWay — Lead Platform with AI Qualification</h3>
+        <div class="role">Full-Stack Developer</div>
+        <div class="block">
+          <b>Problem</b>
+          A recruitment business needed to collect candidates, qualify them, and hand verified
+          leads to paying operators — without losing data in messengers.
+        </div>
+        <div class="block">
+          <b>Solution</b>
+          A multi-role platform: a public job catalog, a candidate account with application
+          tracking, an admin CRM (kanban board of leads), and an operator dashboard. Candidate
+          qualification is assisted by AI (Claude API), and operators only see contact details
+          after they accept a lead.
+        </div>
+        <div class="block">
+          <b>Stack</b>
+          <div class="stack">
+            <span>Next.js 16</span><span>React 19</span><span>TypeScript</span>
+            <span>Prisma</span><span>PostgreSQL</span><span>Tailwind</span>
+            <span>Claude API</span><span>Web Push</span><span>Docker</span>
+          </div>
+        </div>
+        <div class="links-row">
+          <!-- TODO: paste your Vercel demo link here once deployed -->
+          <a href="#contact">Request a demo →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <h2>Let's build your project</h2>
+        <p class="muted">Tell me what you need — I'll reply with a quick plan and timeline.</p>
+        <div class="cta" style="justify-content:center;margin-top:18px">
+          <a class="btn primary" href="mailto:asansbtv@gmail.com">Email me</a>
+          <a class="btn ghost" href="https://github.com/asansbtv-ship-it">GitHub</a>
+          <!-- Add your Upwork button here once your profile is live:
+          <a class="btn ghost" href="YOUR_UPWORK_PROFILE_URL">Upwork profile</a> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">© <span id="y"></span> asansbtv — Full-Stack Next.js &amp; AI Developer</div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
