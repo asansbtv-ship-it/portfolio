@@ -66,6 +66,11 @@
     .links-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px}
     .links-row a{font-size:14px;font-weight:600;color:var(--accent)}
     .note{font-size:13px;color:var(--muted);background:var(--panel-2);border-left:3px solid var(--accent);padding:8px 12px;border-radius:6px;margin-top:14px}
+    .shots{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0 4px}
+    .shots figure{margin:0;background:var(--panel-2);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+    .shots img{width:100%;display:block;border-bottom:1px solid var(--line)}
+    .shots figcaption{font-size:12px;color:var(--muted);padding:8px 11px}
+    @media(max-width:600px){.shots{grid-template-columns:1fr}}
 
     /* contact */
     .contact{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:30px;text-align:center}
@@ -145,6 +150,12 @@
       <div class="case">
         <h3>FlipOS — SaaS for Real Estate Flipping</h3>
         <div class="role">Full-Stack Developer · Ongoing Development</div>
+        <div class="shots">
+          <figure><img src="shots/flipos-dashboard.png" alt="FlipOS dashboard" loading="lazy"><figcaption>Dashboard — active flip properties with ROI &amp; margin</figcaption></figure>
+          <figure><img src="shots/flipos-object.png" alt="FlipOS property card" loading="lazy"><figcaption>Property card — full flip pipeline: purchase → renovation → sale</figcaption></figure>
+          <figure><img src="shots/flipos-finance.png" alt="FlipOS financials" loading="lazy"><figcaption>Financials — actual vs forecast margin &amp; ROI across all deals</figcaption></figure>
+          <figure><img src="shots/flipos-landing.png" alt="FlipOS landing page" loading="lazy"><figcaption>Marketing landing page</figcaption></figure>
+        </div>
         <div class="block">
           <b>Problem</b>
           Real estate flippers tracked deals in spreadsheets and chats — no single place to
@@ -215,6 +226,9 @@
           <!-- Add your Upwork button here once your profile is live:
           <a class="btn ghost" href="YOUR_UPWORK_PROFILE_URL">Upwork profile</a> -->
         </div>
+        <p class="muted" style="margin-top:14px;font-size:14px">
+          or write directly: <a href="mailto:asansbtv@gmail.com" style="color:var(--accent);font-weight:600">asansbtv@gmail.com</a>
+        </p>
       </div>
     </div>
   </section>
